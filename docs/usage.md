@@ -83,6 +83,11 @@ Reference numbers of the released configuration:
 | NExT-GQA (test) | 61.7 | 19.8 | 30.4 | 30.1 | 16.7 | 12.7 |
 | STAR (val)      | 61.3 | 29.8 | 46.2 | 47.2 | 21.2 | 14.9 |
 
+These are measured by running the scripts above against the checkpoints shipped with this release. They
+track the numbers in the paper closely but are not bit-identical: the paper's tables reflect a specific
+training checkpoint/epoch, while `best_model.pth` here is whatever the training script's own
+model-selection criterion saved, which can land on a slightly different epoch run-to-run.
+
 ## Configuration notes
 
 Two settings differ between the two datasets and are exposed as flags, defaulted per dataset to the
@@ -104,10 +109,10 @@ TempCLIP baseline). Please also cite that work when you use this repository.
 ## Citation
 
 ```
-@inproceedings{groundformer,
+@inproceedings{seo2026groundformer,
   title={What You Ask is What You Ground: Bridging Question Intent to Temporal Evidence for Grounded VideoQA},
-  author={TODO},
-  booktitle={TODO},
+  author={Seo, Jinhwan and Han, Kyubeom and Lee, Jumin and Noh, Junhyug and Yoon, Sung-Eui},
+  booktitle={European Conference on Computer Vision (ECCV)},
   year={2026}
 }
 ```
